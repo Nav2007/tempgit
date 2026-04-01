@@ -2,6 +2,6 @@
 using namespace std;
 int main()
 {
-    cout<<"version 1";
+    cout<<"new version";
     return 0;
 }
