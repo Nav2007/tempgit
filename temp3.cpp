@@ -3,9 +3,10 @@ using namespace std;
 void printhi()
 {
     cout<<"Hello";
+    cout<<"hi";
 }
 int main()
 {
-    cout<<"changed 3";
+    cout<<"temp3";
     return 0;
 }
