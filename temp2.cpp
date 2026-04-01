@@ -2,6 +2,6 @@
 using namespace std;
 int main()
 {
-    cout<<"changed yet again";
+    cout<<"no branching";
     return 0;
 }
